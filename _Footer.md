@@ -1,1 +1,1 @@
-* 我的主站 -- [wuh.site](https://wuh.site)
+【Next】[【javascript中的继承】](https://https://github.com/stack-wuh/Blog/wiki/javascript中的继承)
